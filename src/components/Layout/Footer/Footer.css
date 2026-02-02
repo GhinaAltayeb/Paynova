@@ -1,0 +1,18 @@
+@reference "../../../app.css";
+@reference "tailwindcss";
+
+
+footer a {
+    @apply flex gap-2 items-center no-underline text-(--grey-color);
+    transition: all 0.3s linear
+}
+footer a svg{
+    @apply text-normal hidden ;
+    transition: all 0.3s linear
+}
+footer a:hover{
+    @apply text-(--text-primary);
+}
+footer a:hover svg{
+    @apply block;
+}

@@ -1,0 +1,40 @@
+/* In your global CSS file or component CSS */
+@import "tailwindcss";
+@import "tw-animate-css";
+@tailwind utilities;
+@custom-variant dark (&:is(.dark *));
+
+/* Custom styles for the reports page */
+.payment-reports {
+    @apply min-h-screen bg-gray-50;
+}
+
+/* Print styles */
+@media print {
+    .payment-reports {
+        background: white !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .print-table {
+        page-break-inside: avoid;
+    }
+
+    h1,
+    h2,
+    h3 {
+        page-break-after: avoid;
+    }
+
+    table {
+        page-break-inside: auto;
+    }
+
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+}

@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@tailwind utilities;
+@custom-variant dark (&:is(.dark *));
+
+.user-profile-container {
+    padding: 0rem;
+    /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+    min-height: 100vh;
+}
+
+.profile-header-card {
+    background: rgba(255, 255, 255, 0.95);
+    /* backdrop-filter: blur(10px); */
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+/* .avatar-section {
+    padding: 2rem 0;
+} */
+
+.user-avatar {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, var(--text-secondary),var(--text-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: white;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.user-name {
+    font-size: var(--text-large);
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg,  var(--text-secondary) ,var(--text-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.badge,.verified-badge {
+    font-size: var(--text-small) !important;
+    padding: 0.7rem 1rem !important;
+    @apply rounded-full! flex! items-center! gap-2
+}
+
+.verified-badge{
+    background-color: #45A049 !important;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: none !important;
+    border-radius: var(--border-radius) !important ;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-header-custom {
+    /* background: linear-gradient(to left, #f58c80 , #8786c0); */
+    background-color: #4a4a6d47 !important;
+    color: var(--text-primary) !important;
+    border: none;
+    border-radius: 15px 15px 0 0 !important;
+    border-bottom: none !important;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    font-size: var(--text-normal);
+    @apply flex items-center gap-2
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+
+.info-icon{
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #8786c0, #f58c80);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.info-icon svg {
+    font-size: var(--text-normal);
+}
+
+.info-content {
+    flex: 1;
+}
+
+.info-content label {
+    font-size: var(--text-medium);
+    color: var(--text-secondary) !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0rem;
+    display: block;
+}
+
+.info-content p {
+    font-size: var(--text-small);
+    color: var(--text-primary);
+    font-weight: 500;
+    margin: 0;
+}
+
+.salary-amount {
+    font-size: 1.2rem !important;
+    font-weight: 700 !important;
+    color: #48bb78 !important;
+}
+
+.national-number {
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+    /* color: #2d3748; */
+}
+
+.user-id {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #667eea;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .user-profile-container {
+        padding: 1rem;
+    }
+
+    .user-name {
+        font-size: 1.5rem;
+    }
+
+    .info-item {
+        flex-direction: row;
+        gap: 10px;
+        /* text-align: center; */
+    }
+
+    .info-icon {
+        margin-right: 0;
+        /* margin-bottom: 0.5rem; */
+    }
+}

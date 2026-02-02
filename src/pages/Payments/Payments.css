@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+/* @import "tailwindcss/preflight"; */
+@tailwind utilities;
+
+@custom-variant dark (&:is(.dark *));
+
+.color-filter span {
+    font-size: var(--font-medium);
+    color: var(--text-primary);
+}
+
+.payment .popover svg {
+    font-size: var(--font-normal) !important;
+}
+
+
+/* .add-payment label{
+    font-size: var(--font-medium);
+    font-weight: 500;
+    @apply w-28 text-left ;
+}
+
+.add-payment input,.add-payment select{
+    font-size: var(--font-medium);
+}
+
+.add-payment select option:hover{
+    background-color: var(--accent-light) !important; 
+} */
+
+.rbc-toolbar {
+    align-items: flex-start;
+    row-gap: 5px;
+}
+
+.rbc-toolbar .rbc-btn-group {
+    row-gap: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dark .rbc-toolbar button {
+    color: white;
+}
+
+.dark .rbc-toolbar button:hover,
+.dark .rbc-toolbar button:active,
+.dark .rbc-toolbar button:focus,
+.dark .rbc-toolbar button.rbc-active {
+    color: #1F1E50;
+}

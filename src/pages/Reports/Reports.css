@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@tailwind utilities;
+@custom-variant dark (&:is(.dark *));
+
+
+
+.swiper-card {
+    @apply px-14 py-7 bg-[url(/public/images/bankCard.jpg)] bg-cover;
+    border-radius: var(--border-radius);
+}
+
+.swiper-card .card-number span{
+    font-size: var(--font-xsmall);
+}

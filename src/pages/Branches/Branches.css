@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@tailwind utilities;
+
+@custom-variant dark (&:is(.dark *));
+
+.branch-card{
+    /* box-shadow: 0px 2px 2px 0px #04172826; */
+    border-bottom: 1px solid #aca8a867;
+}
+
+.branch-card:nth-last-child(-n+2) {
+    border: none !important;
+    padding-bottom: 0px !important;
+}
+
+.branch-card p{
+    font-size: var(--font-small);
+    color: var(--text-secondary);
+    @apply flex items-center gap-2 mb-0
+}
+
+.branch-card img,.branch-card svg{
+    width: 20px;
+    color: var(--accent-primary);
+}
+.separator {
+    box-shadow: 0px 1px 2px 0px #04172826;
+}
+
+.dark .separator {
+    box-shadow: 0px 1px 2px 0px #1474c826;
+}
